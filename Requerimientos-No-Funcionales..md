@@ -36,12 +36,7 @@ La interacción con el usuario debe realizarse a través de una **línea de coma
 
 ---
 
-## 6. Precisión en los Cálculos
-Los resultados de las operaciones deben ser lo más exactos posible, evitando errores de redondeo innecesarios.
-
----
-
-## 7. Compatibilidad con Diferentes Sistemas Operativos
+## 6. Compatibilidad con Diferentes Sistemas Operativos
 El programa debe poder ejecutarse en los siguientes sistemas operativos sin requerir configuraciones adicionales:
 - Windows
 - macOS
@@ -49,15 +44,7 @@ El programa debe poder ejecutarse en los siguientes sistemas operativos sin requ
 
 ---
 
-## 8. Documentación Clara
-Se debe incluir un documento o un archivo `README.md` que contenga:
-- Instrucciones de instalación.
-- Guía de uso.
-- Explicación de la implementación.
-
----
-
-## 9. Manejo de Errores Robusto
+## 7. Manejo de Errores Robusto
 El sistema debe:
 - Validar las entradas del usuario.
 - Manejar excepciones correctamente.
@@ -65,12 +52,9 @@ El sistema debe:
 
 ---
 
-## 10. Implementación de Pruebas
+## 8. Implementación de Pruebas
 Se deben desarrollar:
 - Pruebas unitarias para cada operación matemática.
 - Pruebas funcionales para asegurar la correcta interacción con el usuario.
 
 ---
-
-## Autor
-César Mora Correa
