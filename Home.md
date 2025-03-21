@@ -13,3 +13,5 @@ La **Calculadora SOA** permite realizar las siguientes operaciones:
 El usuario puede **realizar múltiples operaciones** en una misma sesión a través de la consola, hasta que decida salir.
 
 > **Nota:** Solo admite números **enteros positivos**.
+
+[PRESENTACIONES CALCULADORA SOA](https://www.canva.com/design/DAGhwk4fAaU/nJvbbWqyZRLMRzf48nNT8g/edit?utm_content=DAGhwk4fAaU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
