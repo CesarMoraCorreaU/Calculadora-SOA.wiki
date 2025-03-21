@@ -33,8 +33,3 @@ El objetivo es validar el correcto ingreso de datos por parte del usuario y la s
 - El flujo permite al usuario repetir operaciones o salir en cualquier momento.
 
 ---
-
-## 🛠️ Entorno de Pruebas
-- **Sistema Operativo:** Windows / Linux / macOS  
-- **Entorno de ejecución:** Consola de comandos (CLI)  
-- **Versión de Python:** 3.x  
